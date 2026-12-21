@@ -5,7 +5,7 @@ permalink: /pay-rent/privacy/
 
 # Apparens — Privacy Policy
 
-Effective: 2026-12-06
+Effective: 2026-12-20
 
 Apparens is a personal app for tracking utility meter readings and monthly bills. It is local-first: there are no accounts, and your data stays on your phone.
 
@@ -26,6 +26,8 @@ Meter photos are recognized on the device (Google ML Kit on-device text recognit
 **Feedback you send.** When you use **More → Send feedback**, your message, the contact you optionally enter, the photo you optionally attach, the app version and the phone model are sent to Sentry. With crash reports turned off, feedback opens in the share menu instead and goes to the app you pick.
 
 **Design test (only if you agree).** While the developer compares the classic and the new design, testers use each one for a period and then keep the one they prefer. The design switches on the phone; joining the test sends nothing. Only if you tap **Help** when asked, or turn on **More → Help compare designs**, the app sends anonymous usage numbers to Sentry, together with crash reports: which design is on and why (scheduled or picked by you), the test period and day, whether a reading was typed, recognized or recognized and corrected, how many seconds entering it took, when a bill is opened or shared and in which format, one mark per day the app is used, design switches, the 1–5 scores you give and the design you keep. Each number carries a random tester ID created for the test, so that both designs can be compared for the same person; it is not linked to the crash-report installation ID, your name or anything else. No readings, amounts, photos, addresses, names or other content you entered are sent. It works only while crash reports are on, and you can turn it off at any time. The app reads whether the test is running from a small file on the project's GitHub Pages site (`deadbyback.github.io`); that request contains nothing about you.
+
+**Recognition models (only if you turn on the experimental recognizer).** The experimental recognizer in **More → Experimental text recognition** needs model files that are not part of the app. When you turn it on and confirm, the app downloads them from [Hugging Face](https://huggingface.co) (`huggingface.co`, repository `sheoth/apparens-ocr-models`). The request asks only for the files; it contains nothing about you or your data, but the server sees your IP address and which files you download. You can update or delete the models in **More → Recognition models**.
 
 **Update checks.** Builds installed from GitHub ask the GitHub Releases page once a day whether a new version exists. The request contains no information about you or your data. You can turn it off in **More → Check for updates**.
 
@@ -65,6 +67,7 @@ Apparens зберігає житло, лічильники, показники, 
 - **зразки для розпізнавання**, якщо ви дозволили: вирізана частина фото лише з цифрами лічильника, збережене значення, те, що розпізнав застосунок, і тип лічильника, без адреси, номера лічильника й інших даних про вас. Надсилаються самі, лише через Wi-Fi, до окремого проєкту Sentry (ЄС). Вимкнути надсилання й видалити вже надіслані зразки можна в **Ще → Резервна копія**;
 - **тест дизайну, лише за вашою згодою**: анонімні цифри (який дизайн увімкнено, скільки секунд займає показник, відкриття й надсилання рахунків, ваші оцінки 1–5 і обраний дизайн) з випадковим ідентифікатором тестера, без показників, сум, фото й адрес. Працює лише разом зі звітами про збої, вимикається в **Ще → Допомагати порівнювати дизайни**;
 - **перевірка оновлень** у збірках із GitHub: раз на добу, без жодних даних про вас.
+- **моделі розпізнавання**, лише якщо ви ввімкнули експериментальне розпізнавання: застосунок завантажує файли моделей із Hugging Face (`huggingface.co`). Запит не містить нічого про вас, але сервер бачить вашу IP-адресу. Оновити чи видалити моделі можна в **Ще → Моделі розпізнавання**;
 
 **Пошук адреси на мапі** працює лише після натискання «Знайти на мапі»: мапа завантажується з OpenStreetMap, місцезнаходження зчитується один раз (якщо ви дозволили), а координати обраної точки йдуть лише до вбудованого геокодера телефона (зазвичай Google), щоб визначити адресу. Координати не зберігаються, на телефоні лишаються тільки адреса й область.
 
