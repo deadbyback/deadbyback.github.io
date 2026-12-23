@@ -5,7 +5,7 @@ permalink: /pay-rent/privacy/
 
 # Apparens — Privacy Policy
 
-Effective: 2026-12-20
+Effective: 2026-12-23
 
 Apparens is a personal app for tracking utility meter readings and monthly bills. It is local-first: there are no accounts, and your data stays on your phone.
 
@@ -44,7 +44,7 @@ Crash reports, feedback and design-test numbers are kept for up to 90 days, used
 
 ## Deleting your data
 
-Uninstalling the app deletes everything stored on the phone. Recognition samples you sent are deleted when you turn sending off or delete the samples in **More → Backup**, as described above. To have crash reports, feedback or design-test numbers deleted, open an issue at <https://github.com/deadbyback/pay-rent/issues> or write to the contact in the Google Play listing.
+Uninstalling the app deletes everything stored on the phone. You can also erase it without uninstalling in **More → Backup → Erase all data**: this resets the app on this phone only and does not touch data on the server. Recognition samples you sent are deleted when you turn sending off or delete the samples in **More → Backup**, as described above. To have crash reports, feedback or design-test numbers deleted, open an issue at <https://github.com/deadbyback/pay-rent/issues> or write to the contact in the Google Play listing.
 
 ## Children
 
