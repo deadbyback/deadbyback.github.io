@@ -5,17 +5,31 @@ permalink: /pay-rent/privacy/
 
 # Apparens — Privacy Policy
 
-Effective: 2026-12-23
+Effective: 2026-12-25
 
-Apparens is a personal app for tracking utility meter readings and monthly bills. It is local-first: there are no accounts, and your data stays on your phone.
+Apparens is a personal app for tracking utility meter readings and monthly bills. It is local-first: you do not need an account, and your data stays on your phone unless you choose to sign in and turn on synchronization (see **Account and synchronization**).
 
 ## Data that stays on your phone
 
-Properties, meters, readings, meter photos, tariffs, bills, payments and reminders are stored only on your device. The app never uploads them, except the recognition samples described below, and only if you allow it. They leave the phone only when you choose to: when you share an exported bill (PDF or image) or a backup file through the system share menu, they go to the app and recipient you pick.
+Properties, meters, readings, meter photos, tariffs, bills, payments and reminders are stored only on your device. The app does not upload them, except the recognition samples described below if you allow it, and the data synchronized to your account if you sign in and turn on synchronization. Otherwise they leave the phone only when you choose to: when you share an exported bill (PDF or image) or a backup file through the system share menu, they go to the app and recipient you pick.
 
 **Finding your address on the map.** This happens only when you tap **Find on the map** in your home's details. The map is OpenStreetMap: map tiles for the area on screen are downloaded from the OpenStreetMap Foundation's tile server (`tile.openstreetmap.org`), which sees which part of the map you view and your IP address. If you allow location access, the app reads your position once to open the map there; it never tracks location in the background. When you confirm the pin, its coordinates are sent to your phone's built-in geocoder (on most Android phones it is provided by Google) to look up the street, house, city and region. The coordinates are not stored or sent anywhere else; only the address and region you keep are saved on the phone, like the rest of your data.
 
 Meter photos are recognized on the device (Google ML Kit on-device text recognition). Photos are not sent to Google or anyone else for recognition.
+
+## Account and synchronization (optional)
+
+The app works fully without an account. If you want your data on several phones, you can sign in in **More → Account and sync** with a one-time code sent to your email address, or with your Google account, and turn on **Synchronize**. Builds without a server address do not show this item.
+
+**What the server stores.** The developer's server (in Germany, EU) keeps:
+- your email address, the language of the app and how you sign in (email, Google); for Google, the account ID Google gives the app and the verified email address; the app never gets your Google password;
+- the list of phones signed in to the account: the platform (Android), the app version, the version of the app's database, the date of sign-in and of last use; a hash of the session's refresh token (not the token itself);
+- while a sign-in or deletion code is valid (10 minutes), a hash of that code, not the code;
+- the synchronized data: properties (name, address, region, city, area, number of residents, currency, your role), meters (type, unit, serial number, supplier and the personal account number and link you entered, submission days), readings (value, date, source and note), tariffs, bills with their lines, payments, reminders and records of readings you submitted to a supplier. **Meter photos are not uploaded in this version**: they stay on the phone.
+
+Nothing is sent before you sign in and turn synchronization on. Synchronization is used only to keep your data on your phones; the data is not read for any other purpose, not sold and not shared for advertising. Turning synchronization off or signing out stops sending; it does not delete what is already on the server. To delete it, delete the account (below).
+
+**Who handles it.** The code email is sent by [Brevo](https://www.brevo.com) (the email address and the code; EU). Sign-in with Google goes through Google (Google sees that you sign in to this app). The server runs at a hosting provider in Germany (netcup). Unreadable (encrypted) daily backups of the server database are kept at [Cloudflare](https://www.cloudflare.com) R2 (EU): 7 daily, 4 weekly and 6 monthly copies, so deleted data disappears from backups within 6 months. Errors of the server go to Sentry (EU) without your email address or data. The server also keeps ordinary technical logs (time, address of the request, result and IP address, no request contents) for a short time to run and protect the service. Data is sent over HTTPS only.
 
 ## Data sent to the developer
 
@@ -40,11 +54,15 @@ Crash reports, feedback and design-test numbers are kept for up to 90 days, used
 - **Camera** — to photograph meters. Optional: readings can be typed in.
 - **Notifications** — reminders to submit readings and pay bills.
 - **Location** (optional) — asked only when you tap **Find on the map**, to open the map at your position. Without it you move the map by hand or type the address.
-- **Internet** — crash reports, feedback, recognition samples if you allow them, update checks and the map described above.
+- **Internet** — crash reports, feedback, recognition samples if you allow them, sign-in and synchronization if you use them, update checks and the map described above.
 
 ## Deleting your data
 
-Uninstalling the app deletes everything stored on the phone. You can also erase it without uninstalling in **More → Backup → Erase all data**: this resets the app on this phone only and does not touch data on the server. Recognition samples you sent are deleted when you turn sending off or delete the samples in **More → Backup**, as described above. To have crash reports, feedback or design-test numbers deleted, open an issue at <https://github.com/deadbyback/pay-rent/issues> or write to the contact in the Google Play listing.
+Uninstalling the app deletes everything stored on the phone. You can also erase it without uninstalling in **More → Backup → Erase all data**: this resets the app on this phone only and does not touch data on the server.
+
+**Account and data on the server.** In **More → Account and sync → Delete account** you can delete the account yourself: the app sends a code to your email address, and after you enter it the server deletes at once your email address, the list of phones and all synchronized data (properties you own are deleted with everything in them). What is on this phone and bills you already shared stay. Copies in encrypted backups expire within 6 months. You can also ask by email from the address of your account: write to <hello@apparens.pp.ua>, we reply and delete within 7 days. More details: <https://apparens.pp.ua/delete-account/>.
+
+Recognition samples you sent are deleted when you turn sending off or delete the samples in **More → Backup**, as described above. To have crash reports, feedback or design-test numbers deleted, open an issue at <https://github.com/deadbyback/pay-rent/issues> or write to the contact in the Google Play listing.
 
 ## Children
 
@@ -58,10 +76,11 @@ Changes to this policy are published in this file. The date at the top shows the
 
 # Apparens — Політика конфіденційності (коротко)
 
-Apparens зберігає житло, лічильники, показники, фото, тарифи й рахунки лише на вашому телефоні. Застосунок не має акаунтів і нічого з цього не вивантажує. Дані залишають телефон лише тоді, коли ви самі ділитеся рахунком (PDF чи зображення) або резервною копією.
+Apparens зберігає житло, лічильники, показники, фото, тарифи й рахунки на вашому телефоні. Обліковий запис не обов'язковий. Якщо ви самі увійдете в обліковий запис і ввімкнете синхронізацію, на наш сервер у Німеччині (ЄС) підуть ваш e-mail, список телефонів і синхронізовані дані (житло, лічильники, показники, тарифи, рахунки, оплати, нагадування); фото лічильників на сервер не надсилаються. Без цього нічого з переліченого не вивантажується. Дані також залишають телефон, коли ви самі ділитеся рахунком (PDF чи зображення) або резервною копією.
 
 Розробнику надсилаються лише:
 
+- **обліковий запис і синхронізація, лише якщо ви увійшли й ввімкнули її**: код входу надсилає Brevo (ЄС), вхід через Google іде через Google, зашифровані резервні копії бази зберігаються в Cloudflare R2 (ЄС) до 6 місяців. Видалити обліковий запис можна самому в **Ще → Обліковий запис і синхронізація → Видалити обліковий запис** (код підтвердження приходить на e-mail) або листом на hello@apparens.pp.ua: з сервера дані зникають одразу, із резервних копій до 6 місяців;
 - **звіти про збої** до Sentry (сервери в ЄС): помилка, версія застосунку, модель телефону, версія Android і випадковий ідентифікатор встановлення, без ваших показників, фото й сум. Вимикається в **Ще → Надсилати звіти про збої**;
 - **відгуки**, які ви надсилаєте самі: текст, контакт і фото за бажанням;
 - **зразки для розпізнавання**, якщо ви дозволили: вирізана частина фото лише з цифрами лічильника, збережене значення, те, що розпізнав застосунок, і тип лічильника, без адреси, номера лічильника й інших даних про вас. Надсилаються самі, лише через Wi-Fi, до окремого проєкту Sentry (ЄС). Вимкнути надсилання й видалити вже надіслані зразки можна в **Ще → Резервна копія**;
