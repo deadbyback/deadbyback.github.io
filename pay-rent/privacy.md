@@ -5,7 +5,7 @@ permalink: /pay-rent/privacy/
 
 # Apparens — Privacy Policy
 
-Effective: 2026-12-25
+Effective: 2026-12-29
 
 Apparens is a personal app for tracking utility meter readings and monthly bills. It is local-first: you do not need an account, and your data stays on your phone unless you choose to sign in and turn on synchronization (see **Account and synchronization**).
 
@@ -39,7 +39,9 @@ Nothing is sent before you sign in and turn synchronization on. Synchronization 
 
 **Feedback you send.** When you use **More → Send feedback**, your message, the contact you optionally enter, the photo you optionally attach, the app version and the phone model are sent to Sentry. With crash reports turned off, feedback opens in the share menu instead and goes to the app you pick.
 
-**Design test (only if you agree).** While the developer compares the classic and the new design, testers use each one for a period and then keep the one they prefer. The design switches on the phone; joining the test sends nothing. Only if you tap **Help** when asked, or turn on **More → Help compare designs**, the app sends anonymous usage numbers to Sentry, together with crash reports: which design is on and why (scheduled or picked by you), the test period and day, whether a reading was typed, recognized or recognized and corrected, how many seconds entering it took, when a bill is opened or shared and in which format, one mark per day the app is used, design switches, the 1–5 scores you give and the design you keep. Each number carries a random tester ID created for the test, so that both designs can be compared for the same person; it is not linked to the crash-report installation ID, your name or anything else. No readings, amounts, photos, addresses, names or other content you entered are sent. It works only while crash reports are on, and you can turn it off at any time. The app reads whether the test is running from a small file on the project's GitHub Pages site (`deadbyback.github.io`); that request contains nothing about you.
+**Usage numbers (only if you agree).** When you first reach the main screens, the app asks whether it may send anonymous usage numbers: **Help** or **No, thanks**. You can change the answer at any time in **More → Help improve the app**. Only if you agree, the app sends them to Sentry together with crash reports, so they stop when crash reports are turned off. They are counts and times with a few fixed categories: one mark per day the app is used; a meter added and its type (for example cold water); the scanner opened from the camera or the gallery, how it ended (photo taken, typed instead, closed), which recognizer was set and how many seconds it took; a reading saved, how it was entered (typed, recognized, or recognized and corrected), the meter type and how many seconds entering took; a bill opened or shared and in which format; the recognition models downloaded, and whether it worked; a backup made or restored; a reminder turned on or off and its kind, whether Android allowed notifications, and a notification opened (from its text or a button). Never the readings themselves, amounts, photos, addresses, names, notes or the text of a notification. Every number carries a random ID created when you agree, so that the steps of one phone can be followed; it is not the crash-report installation ID and is not linked to your name or anything else. Turning the switch off deletes it, and agreeing again makes a new one.
+
+**Design test (only if you agreed to usage numbers).** While the developer compares the classic and the new design, testers use each one for a period and then keep the one they prefer. The design switches on the phone; joining the test sends nothing. If you agreed to usage numbers above, the app also sends which design is on and why (scheduled or picked by you), the test period and day, design switches, the 1–5 scores you give and the design you keep. These carry a random tester ID created for the test, so that both designs can be compared for the same person; it is not linked to the crash-report installation ID, the usage-numbers ID, your name or anything else. The app reads whether the test is running from a small file on the project's GitHub Pages site (`deadbyback.github.io`); that request contains nothing about you.
 
 **Recognition models (only if you turn on the experimental recognizer).** The experimental recognizer in **More → Experimental text recognition** needs model files that are not part of the app. When you turn it on and confirm, the app downloads them from [Hugging Face](https://huggingface.co) (`huggingface.co`, repository `sheoth/apparens-ocr-models`). The request asks only for the files; it contains nothing about you or your data, but the server sees your IP address and which files you download. You can update or delete the models in **More → Recognition models**.
 
@@ -47,14 +49,14 @@ Nothing is sent before you sign in and turn synchronization on. Synchronization 
 
 Like any internet request, these reach the server together with your IP address. The developer has turned off storing IP addresses in Sentry.
 
-Crash reports, feedback and design-test numbers are kept for up to 90 days, used only to fix bugs and improve the app, and never sold or shared with third parties for advertising. The app has no ads and no advertising or tracking analytics; the design-test numbers above are the only usage statistics, and only with your consent.
+Crash reports, feedback, usage numbers and design-test numbers are kept for up to 90 days, used only to fix bugs and improve the app, and never sold or shared with third parties for advertising. The app has no ads and no advertising or tracking analytics; the usage numbers above are the only usage statistics, and only with your consent.
 
 ## Permissions
 
 - **Camera** — to photograph meters. Optional: readings can be typed in.
 - **Notifications** — reminders to submit readings and pay bills.
 - **Location** (optional) — asked only when you tap **Find on the map**, to open the map at your position. Without it you move the map by hand or type the address.
-- **Internet** — crash reports, feedback, recognition samples if you allow them, sign-in and synchronization if you use them, update checks and the map described above.
+- **Internet** — crash reports, feedback, usage numbers and recognition samples if you allow them, sign-in and synchronization if you use them, update checks and the map described above.
 
 ## Deleting your data
 
@@ -62,7 +64,7 @@ Uninstalling the app deletes everything stored on the phone. You can also erase 
 
 **Account and data on the server.** In **More → Account and sync → Delete account** you can delete the account yourself: the app sends a code to your email address, and after you enter it the server deletes at once your email address, the list of phones and all synchronized data (properties you own are deleted with everything in them). What is on this phone and bills you already shared stay. Copies in encrypted backups expire within 6 months. You can also ask by email from the address of your account: write to <hello@apparens.pp.ua>, we reply and delete within 7 days. More details: <https://apparens.pp.ua/delete-account/>.
 
-Recognition samples you sent are deleted when you turn sending off or delete the samples in **More → Backup**, as described above. To have crash reports, feedback or design-test numbers deleted, open an issue at <https://github.com/deadbyback/pay-rent/issues> or write to the contact in the Google Play listing.
+Recognition samples you sent are deleted when you turn sending off or delete the samples in **More → Backup**, as described above. To have crash reports, feedback, usage numbers or design-test numbers deleted, open an issue at <https://github.com/deadbyback/pay-rent/issues> or write to the contact in the Google Play listing.
 
 ## Children
 
@@ -84,10 +86,11 @@ Apparens зберігає житло, лічильники, показники, 
 - **звіти про збої** до Sentry (сервери в ЄС): помилка, версія застосунку, модель телефону, версія Android і випадковий ідентифікатор встановлення, без ваших показників, фото й сум. Вимикається в **Ще → Надсилати звіти про збої**;
 - **відгуки**, які ви надсилаєте самі: текст, контакт і фото за бажанням;
 - **зразки для розпізнавання**, якщо ви дозволили: вирізана частина фото лише з цифрами лічильника, збережене значення, те, що розпізнав застосунок, і тип лічильника, без адреси, номера лічильника й інших даних про вас. Надсилаються самі, лише через Wi-Fi, до окремого проєкту Sentry (ЄС). Вимкнути надсилання й видалити вже надіслані зразки можна в **Ще → Резервна копія**;
-- **тест дизайну, лише за вашою згодою**: анонімні цифри (який дизайн увімкнено, скільки секунд займає показник, відкриття й надсилання рахунків, ваші оцінки 1–5 і обраний дизайн) з випадковим ідентифікатором тестера, без показників, сум, фото й адрес. Працює лише разом зі звітами про збої, вимикається в **Ще → Допомагати порівнювати дизайни**;
+- **анонімні цифри використання, лише за вашою згодою**: лічильники й час із кількома фіксованими категоріями: день, коли застосунок використовували; додавання лічильника та його тип; відкриття сканера (з камери чи галереї), чим закінчилося (знімок, введено вручну, закрито) і скільки секунд тривало; збережений показник, як його введено (вручну, розпізнано, розпізнано й виправлено), тип лічильника й скільки секунд займало введення; відкриття й надсилання рахунку та формат; завантаження моделей розпізнавання й чи вдалося; створення чи відновлення резервної копії; вмикання й вимикання нагадувань, чи дозволив Android сповіщення, і відкриття сповіщення (з тексту чи кнопки). Ніколи самі показники, суми, фото, адреси, імена, нотатки чи текст сповіщень. Усі цифри мають випадковий ідентифікатор, який створюється, коли ви погоджуєтесь; він не пов’язаний з ідентифікатором звітів про збої й не пов’язаний з вами. Працює лише разом зі звітами про збої, вимикається в **Ще → Допомогти покращити застосунок**; вимкнення видаляє ідентифікатор;
+- **тест дизайну, лише якщо ви погодилися на цифри використання**: який дизайн увімкнено, перемикання, ваші оцінки 1–5 і обраний дизайн, з випадковим ідентифікатором тестера, без показників, сум, фото й адрес;
 - **перевірка оновлень** у збірках із GitHub: раз на добу, без жодних даних про вас.
 - **моделі розпізнавання**, лише якщо ви ввімкнули експериментальне розпізнавання: застосунок завантажує файли моделей із Hugging Face (`huggingface.co`). Запит не містить нічого про вас, але сервер бачить вашу IP-адресу. Оновити чи видалити моделі можна в **Ще → Моделі розпізнавання**;
 
 **Пошук адреси на мапі** працює лише після натискання «Знайти на мапі»: мапа завантажується з OpenStreetMap, місцезнаходження зчитується один раз (якщо ви дозволили), а координати обраної точки йдуть лише до вбудованого геокодера телефона (зазвичай Google), щоб визначити адресу. Координати не зберігаються, на телефоні лишаються тільки адреса й область.
 
-Реклами й рекламної аналітики немає; цифри тесту дизайну надсилаються лише за згодою. Щоб видалити надіслані звіти чи відгуки, створіть issue на <https://github.com/deadbyback/pay-rent/issues>.
+Реклами й рекламної аналітики немає; цифри використання та тесту дизайну надсилаються лише за згодою. Щоб видалити надіслані звіти чи відгуки, створіть issue на <https://github.com/deadbyback/pay-rent/issues>.
